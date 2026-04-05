@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Atividade3</string>
+    <string name="sair">Sair</string>
+    <string name="reproduzir">Reproduzir</string>
+    <string name="buscar">Buscar</string>
+    <string name="listar">Listar</string>
+    <string name="cadastrar">Cadastrar</string>
+    <string name="digitar_titulo">Digite o título</string>
+    <string name="reproduzir_midia">Reproduzir</string>
+    <string name="titulo">Título</string>
+    <string name="salvar">Salvar</string>
+    <string name="ano">Ano</string>
+    <string name="digite_o_tiitulo">Digite o título</string>
+    <string name="buscar_midia">Buscar</string>
+    <string name="midia_nao_encontrada">Mídia não encontrada</string>
+    <string name="midia_nao_foi_encontrada">Mídia não encontrada</string>
+    <string name="midia">Midia</string>
+    <string name="midia2">midia</string>
+</resources>
