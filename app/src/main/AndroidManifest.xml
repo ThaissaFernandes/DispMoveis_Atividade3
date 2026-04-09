@@ -11,6 +11,12 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.Atividade3">
+
+        <activity android:name=".BuscaActivity"/>
+        <activity android:name=".CadastroActivity"/>
+        <activity android:name=".ListaActivity"/>
+        <activity android:name=".ReproduzirActivity"/>
+
         <activity
             android:name=".MainActivity"
             android:exported="true">
