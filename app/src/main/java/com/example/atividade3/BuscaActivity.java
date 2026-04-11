@@ -29,5 +29,10 @@ public class BuscaActivity extends AppCompatActivity {
 
             tvResultado.setText(R.string.midia_nao_foi_encontrada);
         });
+        Button btnVoltar = findViewById(R.id.btnVoltar);
+
+        btnVoltar.setOnClickListener(v -> {
+            finish();
+        });
     }
 }

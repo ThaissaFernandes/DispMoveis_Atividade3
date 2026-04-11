@@ -16,4 +16,8 @@
     <string name="midia_nao_foi_encontrada">Mídia não encontrada</string>
     <string name="midia">Midia</string>
     <string name="midia2">midia</string>
+    <string name="voltar">Voltar</string>
+    <string name="voltar_cadastro">Voltar</string>
+    <string name="voltar_lista">Voltar</string>
+    <string name="voltar_reproduzir">Voltar</string>
 </resources>

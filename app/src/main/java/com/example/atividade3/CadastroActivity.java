@@ -83,5 +83,10 @@ public class CadastroActivity extends AppCompatActivity {
                 Toast.makeText(this, "Preencha corretamente os campos!", Toast.LENGTH_SHORT).show();
             }
         });
+        Button btnVoltar = findViewById(R.id.btnVoltar);
+
+        btnVoltar.setOnClickListener(v -> {
+            finish();
+        });
     }
 }

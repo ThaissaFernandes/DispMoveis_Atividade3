@@ -49,4 +49,11 @@
         android:layout_width="320dp"
         android:layout_gravity="center"/>
 
+    <Button
+        android:id="@+id/btnVoltar"
+        android:text="@string/voltar_cadastro"
+        android:layout_height="48dp"
+        android:layout_width="320dp"
+        android:layout_gravity="center"/>
+
 </LinearLayout>

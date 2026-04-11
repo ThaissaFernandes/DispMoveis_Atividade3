@@ -28,5 +28,10 @@ public class ReproduzirActivity extends AppCompatActivity {
 
             Toast.makeText(this, "Mídia não encontrada", Toast.LENGTH_SHORT).show();
         });
+        Button btnVoltar = findViewById(R.id.btnVoltar);
+
+        btnVoltar.setOnClickListener(v -> {
+            finish();
+        });
     }
 }

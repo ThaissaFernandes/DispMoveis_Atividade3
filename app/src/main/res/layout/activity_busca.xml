@@ -14,10 +14,16 @@
         android:id="@+id/btnBuscar"
         android:text="@string/buscar_midia"
         android:layout_height="48dp"
-        android:layout_width="match_parent"/>
+        android:layout_width="320dp"
+        android:layout_gravity="center"/>
     <TextView
         android:id="@+id/tvResultado"
         android:layout_height="48dp"
         android:layout_width="match_parent"/>
-
+    <Button
+        android:id="@+id/btnVoltar"
+        android:text="@string/voltar"
+        android:layout_height="48dp"
+        android:layout_width="320dp"
+        android:layout_gravity="center"/>
 </LinearLayout>
