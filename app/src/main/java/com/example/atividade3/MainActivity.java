@@ -31,6 +31,5 @@ public class MainActivity extends AppCompatActivity {
         btnReproduzir.setOnClickListener(v ->
                 startActivity(new Intent(this, ReproduzirActivity.class)));
 
-        btnSair.setOnClickListener(v -> finish());
     }
 }
